@@ -1,0 +1,1 @@
+const fs=require('node:fs'),path=require('node:path');const root=__dirname,data=JSON.parse(fs.readFileSync(path.join(root,'data.json'),'utf8'));fs.writeFileSync(path.join(root,'snapshot.js'),'window.AY_SNAPSHOT='+JSON.stringify(data).replace(/</g,'\\u003c')+';');

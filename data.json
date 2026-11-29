@@ -1,0 +1,2303 @@
+{
+  "schemaVersion": 2,
+  "academicYear": "2019–20",
+  "scope": "ACAD, IDSN",
+  "sourceType": "User-supplied USC RNR section summary reports",
+  "reportAsOf": null,
+  "capacityDefinition": "EstEnr confirmed by Academic Program Management as section enrollment cap",
+  "preparedAt": "2026-11-29T21:38:33.564Z",
+  "terms": {
+    "fall": {
+      "code": 20193,
+      "label": "Fall 2019",
+      "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+      "sourceSHA256": "8c5096f323fda485cb71f6f8a9ce51033a31fefedc7daf662106b74583a99110",
+      "rows": [
+        {
+          "id": "20193:10200",
+          "section": "10200",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "174",
+          "title": "Innovators Forum",
+          "enrolled": 29,
+          "estimatedEnrollment": 29,
+          "capacity": 29,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 2
+        },
+        {
+          "id": "20193:10202",
+          "section": "10202",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "176",
+          "title": "Rapid Visualization",
+          "enrolled": 29,
+          "estimatedEnrollment": 29,
+          "capacity": 29,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 3
+        },
+        {
+          "id": "20193:10242",
+          "section": "10242",
+          "session": "001",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "176",
+          "title": "Rapid Visualization",
+          "enrolled": 29,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 4
+        },
+        {
+          "id": "20193:10208",
+          "section": "10208",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "177",
+          "title": "Digital Toolbox for Design",
+          "enrolled": 29,
+          "estimatedEnrollment": 29,
+          "capacity": 29,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 5
+        },
+        {
+          "id": "20193:10243",
+          "section": "10243",
+          "session": "001",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "177",
+          "title": "Digital Toolbox for Design",
+          "enrolled": 29,
+          "estimatedEnrollment": 34,
+          "capacity": 34,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 6
+        },
+        {
+          "id": "20193:10207",
+          "section": "10207",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "181g",
+          "title": "Disruptive Innovation",
+          "enrolled": 29,
+          "estimatedEnrollment": 29,
+          "capacity": 29,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 7
+        },
+        {
+          "id": "20193:10212",
+          "section": "10212",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "187",
+          "title": "Digital Toolbox: 3D Design",
+          "enrolled": 31,
+          "estimatedEnrollment": 31,
+          "capacity": 31,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 9
+        },
+        {
+          "id": "20193:10241",
+          "section": "10241",
+          "session": "508",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "188",
+          "title": "Digital Toolbox: Modeling Products I",
+          "enrolled": 17,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 10
+        },
+        {
+          "id": "20193:10209",
+          "section": "10209",
+          "session": "648",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "189",
+          "title": "Digital Toolbox: Modeling Products II",
+          "enrolled": 16,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 11
+        },
+        {
+          "id": "20193:10234",
+          "section": "10234",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "207",
+          "title": "Multimedia for Designers and Entrepreneurs I",
+          "enrolled": 26,
+          "estimatedEnrollment": 26,
+          "capacity": 26,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 12
+        },
+        {
+          "id": "20193:10235",
+          "section": "10235",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "240",
+          "title": "Materials: Denim to Nanotubes",
+          "enrolled": 26,
+          "estimatedEnrollment": 26,
+          "capacity": 26,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 13
+        },
+        {
+          "id": "20193:10232",
+          "section": "10232",
+          "session": "001",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "245",
+          "title": "Product Design I",
+          "enrolled": 15,
+          "estimatedEnrollment": 16,
+          "capacity": 16,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 14
+        },
+        {
+          "id": "20193:10205",
+          "section": "10205",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "275",
+          "title": "Dev I",
+          "enrolled": 20,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 15
+        },
+        {
+          "id": "20193:10210",
+          "section": "10210",
+          "session": "001",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "276",
+          "title": "Dev II",
+          "enrolled": 25,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 16
+        },
+        {
+          "id": "20193:10230",
+          "section": "10230",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "302",
+          "title": "The Hacker Imagination: from Ancient Greece to Cupertino",
+          "enrolled": 34,
+          "estimatedEnrollment": 34,
+          "capacity": 34,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 17
+        },
+        {
+          "id": "20193:10245",
+          "section": "10245",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "324g",
+          "title": "The Practice of Design: Ideation to Innovation",
+          "enrolled": 27,
+          "estimatedEnrollment": 27,
+          "capacity": 27,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 18
+        },
+        {
+          "id": "20193:10206",
+          "section": "10206",
+          "session": "001",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "324g",
+          "title": "The Practice of Design: Ideation to Innovation",
+          "enrolled": 29,
+          "estimatedEnrollment": 32,
+          "capacity": 32,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 19
+        },
+        {
+          "id": "20193:10213",
+          "section": "10213",
+          "session": "001",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "345",
+          "title": "Product Design II",
+          "enrolled": 8,
+          "estimatedEnrollment": 16,
+          "capacity": 16,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 20
+        },
+        {
+          "id": "20193:10224",
+          "section": "10224",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "376",
+          "title": "Discerning and Making I: Concept and Feasibility",
+          "enrolled": 34,
+          "estimatedEnrollment": 34,
+          "capacity": 34,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 21
+        },
+        {
+          "id": "20193:10218",
+          "section": "10218",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "475A",
+          "title": "The Garage Experience",
+          "enrolled": 29,
+          "estimatedEnrollment": 29,
+          "capacity": 29,
+          "credits": 8,
+          "cancelled": false,
+          "unitType": "Variable",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 26
+        },
+        {
+          "id": "20193:34060",
+          "section": "34060",
+          "session": "075",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "510",
+          "title": "Integrative Practices Residential",
+          "enrolled": 19,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 53
+        },
+        {
+          "id": "20193:34062",
+          "section": "34062",
+          "session": "549",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 18,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 54
+        },
+        {
+          "id": "20193:34061",
+          "section": "34061",
+          "session": "551",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 28,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 55
+        },
+        {
+          "id": "20193:34063",
+          "section": "34063",
+          "session": "558",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 19,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 56
+        },
+        {
+          "id": "20193:34072",
+          "section": "34072",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "520",
+          "title": "Design Essentials",
+          "enrolled": 15,
+          "estimatedEnrollment": 18,
+          "capacity": 18,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 58
+        },
+        {
+          "id": "20193:34083",
+          "section": "34083",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "525",
+          "title": "Business Essentials",
+          "enrolled": 20,
+          "estimatedEnrollment": 23,
+          "capacity": 23,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 59
+        },
+        {
+          "id": "20193:34093",
+          "section": "34093",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "530",
+          "title": "Technology Essentials",
+          "enrolled": 18,
+          "estimatedEnrollment": 23,
+          "capacity": 23,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 60
+        },
+        {
+          "id": "20193:34102",
+          "section": "34102",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 20,
+          "estimatedEnrollment": 21,
+          "capacity": 21,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 61
+        },
+        {
+          "id": "20193:34112",
+          "section": "34112",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "545",
+          "title": "Integrative Project",
+          "enrolled": 21,
+          "estimatedEnrollment": 40,
+          "capacity": 40,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 62
+        },
+        {
+          "id": "20193:34122",
+          "section": "34122",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "550",
+          "title": "Opportunity and Uncertainty",
+          "enrolled": 22,
+          "estimatedEnrollment": 23,
+          "capacity": 23,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 63
+        },
+        {
+          "id": "20193:34142",
+          "section": "34142",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 14,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 64
+        },
+        {
+          "id": "20193:34143",
+          "section": "34143",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 21,
+          "estimatedEnrollment": 21,
+          "capacity": 21,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 65
+        },
+        {
+          "id": "20193:34144",
+          "section": "34144",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 6,
+          "estimatedEnrollment": 15,
+          "capacity": 15,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 66
+        },
+        {
+          "id": "20193:34163",
+          "section": "34163",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "570",
+          "title": "Decisions and Solutions",
+          "enrolled": 24,
+          "estimatedEnrollment": 24,
+          "capacity": 24,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 67
+        },
+        {
+          "id": "20193:34164",
+          "section": "34164",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "570",
+          "title": "Decisions and Solutions",
+          "enrolled": 24,
+          "estimatedEnrollment": 24,
+          "capacity": 24,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 68
+        },
+        {
+          "id": "20193:34170",
+          "section": "34170",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "585",
+          "title": "Capstone",
+          "enrolled": 35,
+          "estimatedEnrollment": 40,
+          "capacity": 40,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 69
+        },
+        {
+          "id": "20193:34197",
+          "section": "34197",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 22,
+          "estimatedEnrollment": 24,
+          "capacity": 24,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Fixed",
+          "sourceFile": "JME2_21518_47280_SECT_SUMM_20193.xls",
+          "sourceLine": 75
+        }
+      ],
+      "excluded": [
+        {
+          "section": "10204",
+          "course": "ACAD 182",
+          "reason": "Cancelled (source marked Cancel)"
+        },
+        {
+          "section": "10217",
+          "course": "ACAD 419",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10219",
+          "course": "ACAD 419",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10220",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10229",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10226",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10227",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10228",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10231",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10247",
+          "course": "ACAD 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10248",
+          "course": "ACAD 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10249",
+          "course": "ACAD 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34050",
+          "course": "IDSN 505",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34052",
+          "course": "IDSN 505",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34053",
+          "course": "IDSN 505",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34051",
+          "course": "IDSN 505",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34071",
+          "course": "IDSN 520",
+          "reason": "Cancelled (source marked Cancel)"
+        },
+        {
+          "section": "34192",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34193",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34195",
+          "course": "IDSN 599",
+          "reason": "Cancelled (source marked Cancel)"
+        }
+      ],
+      "duplicates": [
+        {
+          "section": "10217",
+          "keptLine": 22,
+          "duplicateLine": 23
+        },
+        {
+          "section": "10219",
+          "keptLine": 24,
+          "duplicateLine": 25
+        },
+        {
+          "section": "10220",
+          "keptLine": 27,
+          "duplicateLine": 28
+        },
+        {
+          "section": "10229",
+          "keptLine": 29,
+          "duplicateLine": 30
+        },
+        {
+          "section": "10226",
+          "keptLine": 31,
+          "duplicateLine": 32
+        },
+        {
+          "section": "10227",
+          "keptLine": 33,
+          "duplicateLine": 34
+        },
+        {
+          "section": "10228",
+          "keptLine": 35,
+          "duplicateLine": 36
+        },
+        {
+          "section": "10231",
+          "keptLine": 37,
+          "duplicateLine": 38
+        },
+        {
+          "section": "10247",
+          "keptLine": 39,
+          "duplicateLine": 40
+        },
+        {
+          "section": "10248",
+          "keptLine": 41,
+          "duplicateLine": 42
+        },
+        {
+          "section": "10249",
+          "keptLine": 43,
+          "duplicateLine": 44
+        },
+        {
+          "section": "34050",
+          "keptLine": 45,
+          "duplicateLine": 46
+        },
+        {
+          "section": "34052",
+          "keptLine": 47,
+          "duplicateLine": 48
+        },
+        {
+          "section": "34053",
+          "keptLine": 49,
+          "duplicateLine": 50
+        },
+        {
+          "section": "34051",
+          "keptLine": 51,
+          "duplicateLine": 52
+        },
+        {
+          "section": "34192",
+          "keptLine": 70,
+          "duplicateLine": 71
+        },
+        {
+          "section": "34193",
+          "keptLine": 72,
+          "duplicateLine": 73
+        }
+      ],
+      "corrections": []
+    },
+    "spring": {
+      "code": 20201,
+      "label": "Spring 2020",
+      "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+      "sourceSHA256": "38ccbdafcf25693372d45d66aa444f0c8b7a7b551ee2c53a225def8d71bd6a9c",
+      "rows": [
+        {
+          "id": "20201:10200",
+          "section": "10200",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "174",
+          "title": "Innovators Forum",
+          "enrolled": 29,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 2
+        },
+        {
+          "id": "20201:10202",
+          "section": "10202",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "176",
+          "title": "Rapid Visualization",
+          "enrolled": 27,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 3
+        },
+        {
+          "id": "20201:10221",
+          "section": "10221",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "177",
+          "title": "Digital Toolbox for Design",
+          "enrolled": 34,
+          "estimatedEnrollment": 40,
+          "capacity": 40,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 4
+        },
+        {
+          "id": "20201:10204",
+          "section": "10204",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "178",
+          "title": "Digital Toolbox: Motion Graphics",
+          "enrolled": 0,
+          "estimatedEnrollment": 1,
+          "capacity": 1,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 5
+        },
+        {
+          "id": "20201:10215",
+          "section": "10215",
+          "session": "648",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "178",
+          "title": "Digital Toolbox: Motion Graphics",
+          "enrolled": 34,
+          "estimatedEnrollment": 40,
+          "capacity": 40,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 6
+        },
+        {
+          "id": "20201:10203",
+          "section": "10203",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "180",
+          "title": "Digital Toolbox: Sound and Audio",
+          "enrolled": 0,
+          "estimatedEnrollment": 1,
+          "capacity": 1,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 7
+        },
+        {
+          "id": "20201:10213",
+          "section": "10213",
+          "session": "508",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "180",
+          "title": "Digital Toolbox: Sound and Audio",
+          "enrolled": 32,
+          "estimatedEnrollment": 40,
+          "capacity": 40,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 8
+        },
+        {
+          "id": "20201:10201",
+          "section": "10201",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "181g",
+          "title": "Disruptive Innovation",
+          "enrolled": 22,
+          "estimatedEnrollment": 34,
+          "capacity": 34,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 9
+        },
+        {
+          "id": "20201:10208",
+          "section": "10208",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "182",
+          "title": "Case Studies in Innovation",
+          "enrolled": 29,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 10
+        },
+        {
+          "id": "20201:10234",
+          "section": "10234",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "188",
+          "title": "Digital Toolbox: Modeling Products I",
+          "enrolled": 0,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 11
+        },
+        {
+          "id": "20201:10237",
+          "section": "10237",
+          "session": "508",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "188",
+          "title": "Digital Toolbox: Modeling Products I",
+          "enrolled": 27,
+          "estimatedEnrollment": 34,
+          "capacity": 34,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 12
+        },
+        {
+          "id": "20201:10235",
+          "section": "10235",
+          "session": "001",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "189",
+          "title": "Digital Toolbox: Modeling Products II",
+          "enrolled": 0,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 13
+        },
+        {
+          "id": "20201:10238",
+          "section": "10238",
+          "session": "648",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "189",
+          "title": "Digital Toolbox: Modeling Products II",
+          "enrolled": 18,
+          "estimatedEnrollment": 34,
+          "capacity": 34,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 14
+        },
+        {
+          "id": "20201:10222",
+          "section": "10222",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "240",
+          "title": "Materials: Denim to Nanotubes",
+          "enrolled": 17,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 16
+        },
+        {
+          "id": "20201:10232",
+          "section": "10232",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "245",
+          "title": "Product Design I",
+          "enrolled": 28,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 17
+        },
+        {
+          "id": "20201:10236",
+          "section": "10236",
+          "session": "001",
+          "registration": "R",
+          "prefix": "ACAD",
+          "number": "245",
+          "title": "Product Design I",
+          "enrolled": 0,
+          "estimatedEnrollment": 16,
+          "capacity": 16,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 18
+        },
+        {
+          "id": "20201:10244",
+          "section": "10244",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "260",
+          "title": "Introduction to Healthcare Innovation",
+          "enrolled": 7,
+          "estimatedEnrollment": 34,
+          "capacity": 34,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 19
+        },
+        {
+          "id": "20201:10209",
+          "section": "10209",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "275",
+          "title": "Dev I",
+          "enrolled": 28,
+          "estimatedEnrollment": 34,
+          "capacity": 34,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 20
+        },
+        {
+          "id": "20201:10231",
+          "section": "10231",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "280",
+          "title": "Designing for Experiences",
+          "enrolled": 28,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 22
+        },
+        {
+          "id": "20201:10206",
+          "section": "10206",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "307",
+          "title": "Multimedia for Designers and Entrepreneurs II",
+          "enrolled": 4,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 23
+        },
+        {
+          "id": "20201:10233",
+          "section": "10233",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "309g",
+          "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
+          "enrolled": 92,
+          "estimatedEnrollment": 95,
+          "capacity": 95,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 24
+        },
+        {
+          "id": "20201:10239",
+          "section": "10239",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "324g",
+          "title": "The Practice of Design: Ideation to Innovation",
+          "enrolled": 26,
+          "estimatedEnrollment": 34,
+          "capacity": 34,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 25
+        },
+        {
+          "id": "20201:10214",
+          "section": "10214",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "360",
+          "title": "Design Consulting: Problem Solving for Organizations",
+          "enrolled": 27,
+          "estimatedEnrollment": 36,
+          "capacity": 36,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 29
+        },
+        {
+          "id": "20201:10224",
+          "section": "10224",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "376",
+          "title": "Discerning and Making I: Concept and Feasibility",
+          "enrolled": 0,
+          "estimatedEnrollment": 29,
+          "capacity": 29,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 30
+        },
+        {
+          "id": "20201:10243",
+          "section": "10243",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "377",
+          "title": "Discerning and Making II: Creation and Implementation",
+          "enrolled": 33,
+          "estimatedEnrollment": 34,
+          "capacity": 34,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 31
+        },
+        {
+          "id": "20201:10219",
+          "section": "10219",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "475B",
+          "title": "The Garage Experience",
+          "enrolled": 29,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 8,
+          "cancelled": false,
+          "unitType": "Variable",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 36
+        },
+        {
+          "id": "20201:10211",
+          "section": "10211",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "499",
+          "title": "Special Topics",
+          "enrolled": 11,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Fixed",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 51
+        },
+        {
+          "id": "20201:10207",
+          "section": "10207",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "499",
+          "title": "Special Topics",
+          "enrolled": 3,
+          "estimatedEnrollment": 16,
+          "capacity": 16,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Fixed",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 52
+        },
+        {
+          "id": "20201:10210",
+          "section": "10210",
+          "session": "001",
+          "registration": "D",
+          "prefix": "ACAD",
+          "number": "499",
+          "title": "Special Topics",
+          "enrolled": 15,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Fixed",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 53
+        },
+        {
+          "id": "20201:34056",
+          "section": "34056",
+          "session": "551",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "505",
+          "title": "Intensive",
+          "enrolled": 10,
+          "estimatedEnrollment": 10,
+          "capacity": 10,
+          "credits": 1,
+          "cancelled": false,
+          "unitType": "Variable",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 66
+        },
+        {
+          "id": "20201:34055",
+          "section": "34055",
+          "session": "558",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "505",
+          "title": "Intensive",
+          "enrolled": 25,
+          "estimatedEnrollment": 25,
+          "capacity": 25,
+          "credits": 1,
+          "cancelled": false,
+          "unitType": "Variable",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 67
+        },
+        {
+          "id": "20201:34060",
+          "section": "34060",
+          "session": "075",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "510",
+          "title": "Integrative Practices Residential",
+          "enrolled": 20,
+          "estimatedEnrollment": 25,
+          "capacity": 25,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 68
+        },
+        {
+          "id": "20201:34062",
+          "section": "34062",
+          "session": "549",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 24,
+          "estimatedEnrollment": 24,
+          "capacity": 24,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 69
+        },
+        {
+          "id": "20201:34063",
+          "section": "34063",
+          "session": "644",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 18,
+          "estimatedEnrollment": 24,
+          "capacity": 24,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 70
+        },
+        {
+          "id": "20201:34072",
+          "section": "34072",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "520",
+          "title": "Design Essentials",
+          "enrolled": 17,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 71
+        },
+        {
+          "id": "20201:34082",
+          "section": "34082",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "525",
+          "title": "Business Essentials",
+          "enrolled": 19,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 72
+        },
+        {
+          "id": "20201:34092",
+          "section": "34092",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "530",
+          "title": "Technology Essentials",
+          "enrolled": 16,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 73
+        },
+        {
+          "id": "20201:34103",
+          "section": "34103",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 0,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 74
+        },
+        {
+          "id": "20201:34102",
+          "section": "34102",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 21,
+          "estimatedEnrollment": 25,
+          "capacity": 25,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 75
+        },
+        {
+          "id": "20201:34112",
+          "section": "34112",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "545",
+          "title": "Integrative Project",
+          "enrolled": 18,
+          "estimatedEnrollment": 40,
+          "capacity": 40,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 76
+        },
+        {
+          "id": "20201:34122",
+          "section": "34122",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "550",
+          "title": "Opportunity and Uncertainty",
+          "enrolled": 22,
+          "estimatedEnrollment": 22,
+          "capacity": 22,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 77
+        },
+        {
+          "id": "20201:34142",
+          "section": "34142",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 18,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 79
+        },
+        {
+          "id": "20201:34143",
+          "section": "34143",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 8,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 80
+        },
+        {
+          "id": "20201:34162",
+          "section": "34162",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "570",
+          "title": "Decisions and Solutions",
+          "enrolled": 0,
+          "estimatedEnrollment": 15,
+          "capacity": 15,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 81
+        },
+        {
+          "id": "20201:34163",
+          "section": "34163",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "570",
+          "title": "Decisions and Solutions",
+          "enrolled": 17,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 82
+        },
+        {
+          "id": "20201:34164",
+          "section": "34164",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "570",
+          "title": "Decisions and Solutions",
+          "enrolled": 20,
+          "estimatedEnrollment": 22,
+          "capacity": 22,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 83
+        },
+        {
+          "id": "20201:34170",
+          "section": "34170",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "585",
+          "title": "Capstone",
+          "enrolled": 51,
+          "estimatedEnrollment": 55,
+          "capacity": 55,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 84
+        },
+        {
+          "id": "20201:34196",
+          "section": "34196",
+          "session": "068",
+          "registration": "R",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 6,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Fixed",
+          "sourceFile": "JME2_21518_47300_SECT_SUMM_20201.xls",
+          "sourceLine": 91
+        }
+      ],
+      "excluded": [
+        {
+          "section": "10240",
+          "course": "ACAD 207",
+          "reason": "Cancelled (source marked Cancel)"
+        },
+        {
+          "section": "10229",
+          "course": "ACAD 277",
+          "reason": "Cancelled (source marked Cancel)"
+        },
+        {
+          "section": "10205",
+          "course": "ACAD 345",
+          "reason": "Cancelled (source marked Cancel)"
+        },
+        {
+          "section": "10212",
+          "course": "ACAD 350",
+          "reason": "Cancelled (source marked Cancel)"
+        },
+        {
+          "section": "10217",
+          "course": "ACAD 419",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10223",
+          "course": "ACAD 445",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10220",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10226",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10227",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10228",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10242",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10245",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10241",
+          "course": "ACAD 491",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10230",
+          "course": "ACAD 499",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10225",
+          "course": "ACAD 499",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10248",
+          "course": "ACAD 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10249",
+          "course": "ACAD 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34052",
+          "course": "IDSN 505",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34053",
+          "course": "IDSN 505",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34123",
+          "course": "IDSN 550",
+          "reason": "Cancelled (source marked Cancel)"
+        },
+        {
+          "section": "34192",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34193",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": null,
+          "course": "IDSN 590",
+          "sourceLine": 85,
+          "reason": "Missing section identifier and enrollment; excluded source row"
+        },
+        {
+          "section": null,
+          "course": "IDSN 590",
+          "sourceLine": 86,
+          "reason": "Missing section identifier and enrollment; excluded source row"
+        }
+      ],
+      "duplicates": [
+        {
+          "section": "10212",
+          "keptLine": 27,
+          "duplicateLine": 28
+        },
+        {
+          "section": "10217",
+          "keptLine": 32,
+          "duplicateLine": 33
+        },
+        {
+          "section": "10223",
+          "keptLine": 34,
+          "duplicateLine": 35
+        },
+        {
+          "section": "10220",
+          "keptLine": 37,
+          "duplicateLine": 38
+        },
+        {
+          "section": "10226",
+          "keptLine": 39,
+          "duplicateLine": 40
+        },
+        {
+          "section": "10227",
+          "keptLine": 41,
+          "duplicateLine": 42
+        },
+        {
+          "section": "10228",
+          "keptLine": 43,
+          "duplicateLine": 44
+        },
+        {
+          "section": "10242",
+          "keptLine": 45,
+          "duplicateLine": 46
+        },
+        {
+          "section": "10245",
+          "keptLine": 47,
+          "duplicateLine": 48
+        },
+        {
+          "section": "10241",
+          "keptLine": 49,
+          "duplicateLine": 50
+        },
+        {
+          "section": "10230",
+          "keptLine": 54,
+          "duplicateLine": 55
+        },
+        {
+          "section": "10225",
+          "keptLine": 56,
+          "duplicateLine": 57
+        },
+        {
+          "section": "10248",
+          "keptLine": 58,
+          "duplicateLine": 59
+        },
+        {
+          "section": "10249",
+          "keptLine": 60,
+          "duplicateLine": 61
+        },
+        {
+          "section": "34052",
+          "keptLine": 62,
+          "duplicateLine": 63
+        },
+        {
+          "section": "34053",
+          "keptLine": 64,
+          "duplicateLine": 65
+        },
+        {
+          "section": "34192",
+          "keptLine": 87,
+          "duplicateLine": 88
+        },
+        {
+          "section": "34193",
+          "keptLine": 89,
+          "duplicateLine": 90
+        }
+      ],
+      "corrections": []
+    },
+    "summer": {
+      "code": 20202,
+      "label": "Summer 2020",
+      "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+      "sourceSHA256": "d6b5d2cfdf3fe7a8ddf7ec8109453b840f31207e6be1bd2b4d8ce338cf41da6a",
+      "rows": [
+        {
+          "id": "20202:34060",
+          "section": "34060",
+          "session": "075",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "510",
+          "title": "Integrative Practices Residential",
+          "enrolled": 16,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 14
+        },
+        {
+          "id": "20202:34073",
+          "section": "34073",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "520",
+          "title": "Design Essentials",
+          "enrolled": 14,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 15
+        },
+        {
+          "id": "20202:34083",
+          "section": "34083",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "525",
+          "title": "Business Essentials",
+          "enrolled": 5,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 16
+        },
+        {
+          "id": "20202:34092",
+          "section": "34092",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "530",
+          "title": "Technology Essentials",
+          "enrolled": 9,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 17
+        },
+        {
+          "id": "20202:34102",
+          "section": "34102",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 16,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 18
+        },
+        {
+          "id": "20202:34112",
+          "section": "34112",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "545",
+          "title": "Integrative Project",
+          "enrolled": 20,
+          "estimatedEnrollment": 30,
+          "capacity": 30,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 19
+        },
+        {
+          "id": "20202:34122",
+          "section": "34122",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "550",
+          "title": "Opportunity and Uncertainty",
+          "enrolled": 19,
+          "estimatedEnrollment": 21,
+          "capacity": 21,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 20
+        },
+        {
+          "id": "20202:34143",
+          "section": "34143",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 22,
+          "estimatedEnrollment": 24,
+          "capacity": 24,
+          "credits": 4,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 21
+        },
+        {
+          "id": "20202:34167",
+          "section": "34167",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "577",
+          "title": "Finance for Entrepreneurs",
+          "enrolled": 22,
+          "estimatedEnrollment": 22,
+          "capacity": 22,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 22
+        },
+        {
+          "id": "20202:34170",
+          "section": "34170",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "585",
+          "title": "Capstone",
+          "enrolled": 29,
+          "estimatedEnrollment": 35,
+          "capacity": 35,
+          "credits": 3,
+          "cancelled": false,
+          "unitType": "Single",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 23
+        },
+        {
+          "id": "20202:34194",
+          "section": "34194",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 19,
+          "estimatedEnrollment": 22,
+          "capacity": 22,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Fixed",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 50
+        },
+        {
+          "id": "20202:34196",
+          "section": "34196",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 16,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Fixed",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 51
+        },
+        {
+          "id": "20202:34198",
+          "section": "34198",
+          "session": "068",
+          "registration": "D",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 19,
+          "estimatedEnrollment": 20,
+          "capacity": 20,
+          "credits": 2,
+          "cancelled": false,
+          "unitType": "Fixed",
+          "sourceFile": "JME2_21518_47331_SECT_SUMM_20202.xls",
+          "sourceLine": 52
+        }
+      ],
+      "excluded": [
+        {
+          "section": "10202",
+          "course": "ACAD 419",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10200",
+          "course": "ACAD 419",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10201",
+          "course": "ACAD 490x",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10230",
+          "course": "ACAD 499",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10248",
+          "course": "ACAD 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "10249",
+          "course": "ACAD 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34181",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34182",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34183",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34184",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34185",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34186",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34187",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34188",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34189",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34190",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34191",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34192",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        },
+        {
+          "section": "34193",
+          "course": "IDSN 590",
+          "reason": "Missing enrollment (blank CurEnr)"
+        }
+      ],
+      "duplicates": [
+        {
+          "section": "10202",
+          "keptLine": 2,
+          "duplicateLine": 3
+        },
+        {
+          "section": "10200",
+          "keptLine": 4,
+          "duplicateLine": 5
+        },
+        {
+          "section": "10201",
+          "keptLine": 6,
+          "duplicateLine": 7
+        },
+        {
+          "section": "10230",
+          "keptLine": 8,
+          "duplicateLine": 9
+        },
+        {
+          "section": "10248",
+          "keptLine": 10,
+          "duplicateLine": 11
+        },
+        {
+          "section": "10249",
+          "keptLine": 12,
+          "duplicateLine": 13
+        },
+        {
+          "section": "34181",
+          "keptLine": 24,
+          "duplicateLine": 25
+        },
+        {
+          "section": "34182",
+          "keptLine": 26,
+          "duplicateLine": 27
+        },
+        {
+          "section": "34183",
+          "keptLine": 28,
+          "duplicateLine": 29
+        },
+        {
+          "section": "34184",
+          "keptLine": 30,
+          "duplicateLine": 31
+        },
+        {
+          "section": "34185",
+          "keptLine": 32,
+          "duplicateLine": 33
+        },
+        {
+          "section": "34186",
+          "keptLine": 34,
+          "duplicateLine": 35
+        },
+        {
+          "section": "34187",
+          "keptLine": 36,
+          "duplicateLine": 37
+        },
+        {
+          "section": "34188",
+          "keptLine": 38,
+          "duplicateLine": 39
+        },
+        {
+          "section": "34189",
+          "keptLine": 40,
+          "duplicateLine": 41
+        },
+        {
+          "section": "34190",
+          "keptLine": 42,
+          "duplicateLine": 43
+        },
+        {
+          "section": "34191",
+          "keptLine": 44,
+          "duplicateLine": 45
+        },
+        {
+          "section": "34192",
+          "keptLine": 46,
+          "duplicateLine": 47
+        },
+        {
+          "section": "34193",
+          "keptLine": 48,
+          "duplicateLine": 49
+        }
+      ],
+      "corrections": []
+    }
+  }
+}
